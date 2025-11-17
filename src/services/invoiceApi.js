@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const INVOICE_API_BASE_URL = "http://localhost:5024/api"; // Replace with Invoice Service port
+const INVOICE_API_BASE_URL = "http://localhost:5024/api";
 
 const invoiceApi = axios.create({ baseURL: INVOICE_API_BASE_URL });
 

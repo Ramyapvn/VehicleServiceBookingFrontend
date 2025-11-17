@@ -66,12 +66,12 @@ const BookingForm = () => {
   return (
     <div className="booking-wrapper">
       <div className="booking-card">
-        {/* Left Visual */}
+        
         <div className="booking-visual">
           <div className="service-image-css"></div>
         </div>
 
-        {/* Right Form */}
+        
 
         <div className="booking-form">
           <h3 className="text-center mb-4 fw-bold" style={{ color: '#ffffff' }}>

@@ -40,7 +40,7 @@ function AdminDashboard() {
     <div className="container mt-5">
       <h2 className="mb-4 text-center fw-bold">🛠️ Admin Dashboard</h2>
 
-      {/* Admin Actions */}
+     
       <div className="row g-4 mb-5">
         <div className="col-md-4">
           <div className="card shadow-sm h-100">
@@ -79,14 +79,14 @@ function AdminDashboard() {
         </div>
       </div>
 
-      {/* Quick Links */}
+      
       <div className="mb-4">
         <h4>🔧 Management Links</h4>
         <ul className="list-group list-group-flush">
           <li className="list-group-item"><Link to="/add-service-center">Add Service Center</Link></li>
           <li className="list-group-item"><Link to="/add-mechanic">Add Mechanic</Link></li>
           <li className="list-group-item"><Link to="/add-service-type">Add Service Type</Link></li>
-          <li className="list-group-item"><Link to="/assign-service-type">Assign Service Type</Link></li>
+          {/* <li className="list-group-item"><Link to="/assign-service-type">Assign Service Type</Link></li> */}
         </ul>
       </div>
 

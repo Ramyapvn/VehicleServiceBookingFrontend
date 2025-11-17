@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const bookingApi = axios.create({
-  baseURL: 'http://localhost:5258/api', // Update if your BookingService runs on a different port
+  baseURL: 'http://localhost:5258/api', 
 });
 
 bookingApi.interceptors.request.use(config => {

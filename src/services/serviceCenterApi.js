@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const SERVICE_CENTER_API_BASE_URL = "http://localhost:5249/api"; // Update port if needed
+const SERVICE_CENTER_API_BASE_URL = "http://localhost:5249/api"; 
 
 const serviceCenterApi = axios.create({
   baseURL: SERVICE_CENTER_API_BASE_URL,

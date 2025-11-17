@@ -1,5 +1,3 @@
-
-// src/components/MechanicList.js
 import React, { useEffect, useState } from 'react';
 import { getAllMechanics } from '../services/serviceCenterService';
 

@@ -4,7 +4,7 @@ import '../styling/Home.css';
 function Home() {
   return (
     <div className="home-wrapper">
-      {/* Hero Section */}
+      
       <section className="hero-section">
         <div className="hero-overlay">
           <div className="hero-content text-center">
@@ -14,7 +14,6 @@ function Home() {
         </div>
       </section>
  
-      {/* Services Section */}
       <section id="services" className="services">
         <h2>Our Services</h2>
         <div className="service-grid">
@@ -35,7 +34,7 @@ function Home() {
             <p>Cooling system diagnostics, gas refill, and filter cleaning.</p>
           </div>
  
-          {/* Added services */}
+          
           <div className="service-card">
             <h3>🔋 Battery Replacement</h3>
             <p>Testing, terminal cleaning, and quick swaps with warranty-backed batteries.</p>
@@ -55,7 +54,7 @@ function Home() {
         </div>
       </section>
  
-      {/* About Section */}
+      
       <section id="about" className="about-section">
   <div className="about-container">
     <div className="about-text">
@@ -78,9 +77,6 @@ function Home() {
     </div>
   </div>
 </section>
-
- 
-      {/* --- ✅ NEW: Contact Us Section --- */}
       <section id="contact" className="contact-us">
   <h3 className="contact-title">📞 Get In Touch</h3>
   <div className="contact-container">

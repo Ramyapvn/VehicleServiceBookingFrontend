@@ -62,7 +62,6 @@ const handleDelete = async (id) => {
     fetchBookings();
   }, [fetchVehicles, token]);
 
-  // --- Booking Handlers (Preserved Functionality) ---
 
   const handleBookingEdit = (booking) => {
     setEditingBooking(booking.bookingId);
@@ -106,18 +105,18 @@ const handleDelete = async (id) => {
       alert('Cancel failed.');
     }
   };
-  // --- End Booking Handlers ---
+
 
   return (
     <div className="dashboard-wrapper container mt-5">
-      {/* Header */}
+      
       <div className="dashboard-header text-center mb-5">
         <h2 className="fw-bold">👤 Welcome to VSB</h2>
         <p className="text-muted">Manage your profile and vehicles with ease</p>
       </div>
 
 
-      {/* User Info */}
+     
       {user ? (
         <div className="card user-card p-4 shadow-sm mb-4">
           <div className="d-flex align-items-center mb-3">
@@ -143,7 +142,7 @@ const handleDelete = async (id) => {
             <th>Make</th>
             <th>Model</th>
             <th>Registration</th>
-            <th>Actions</th> {/* ✅ Added Actions column */}
+            <th>Actions</th> 
           </tr>
         </thead>
         <tbody>
@@ -155,14 +154,14 @@ const handleDelete = async (id) => {
                 <span className="badge bg-primary">{v.registrationNumber}</span>
               </td>
               <td>
-                {/* ✅ Edit Button */}
+                
                 <button
                   className="btn btn-primary btn-sm me-2"
                   onClick={() => navigate(`/edit-vehicle/${v.vehicleId}`)}
                 >
                   Edit
                 </button>
-                {/* ✅ Delete Button */}
+                
                 <button
                   className="btn btn-danger btn-sm"
                   onClick={() => handleDelete(v.vehicleId)}
@@ -180,7 +179,7 @@ const handleDelete = async (id) => {
   )}
 </section>
 
-      {/* Booking Section */}
+   
       <section className="mt-5">
         <h4 className="mb-3">📅 My Bookings</h4>
         {bookings.length > 0 ? (
@@ -226,7 +225,7 @@ const handleDelete = async (id) => {
           <p className="text-muted">No bookings found.</p>
         )}
 
-        {/* In-Dashboard Booking Edit (Reschedule) Form */}
+        
         {editingBooking && (
           <form onSubmit={handleBookingUpdate} className="edit-form mt-4 p-4 border rounded shadow-sm bg-light">
             <h5 className="mb-3">🔄 Reschedule Booking</h5>

@@ -1,6 +1,6 @@
 import userApi from './api';
 
-export const getAllUsers = () => userApi.get('/User/all-users'); // Admin endpoint
+export const getAllUsers = () => userApi.get('/User/all-users'); 
 
 
 export const getProfile = () => userApi.get('/User/me');
